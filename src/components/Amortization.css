@@ -1,0 +1,93 @@
+.amort {
+  padding: 56px 0 24px;
+}
+
+.amort-table-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow-x: auto;
+  overflow-y: hidden;
+  width: 100%;
+  max-width: 100%;
+}
+
+.amort-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 720px;
+}
+
+.amort-table thead tr {
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.amort-table th {
+  text-align: left;
+  padding: 12px 14px;
+  font-weight: 600;
+  color: var(--text-soft);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.amort-table td {
+  padding: 12px 14px;
+  border-bottom: 1px dashed var(--border);
+  font-family: var(--mono);
+  color: var(--text);
+}
+
+.amort-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.amort-table tbody tr:hover {
+  background: #fff9f3;
+}
+
+.month-cell {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.num-interest {
+  color: var(--accent);
+}
+
+.num-principal {
+  color: var(--accent-ink);
+}
+
+.split-col {
+  min-width: 120px;
+  width: 160px;
+}
+
+.split-bar {
+  display: flex;
+  height: 8px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.split-interest {
+  background: var(--accent);
+}
+
+.split-principal {
+  background: var(--accent-ink);
+}
+
+.amort-footnote {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 14px 0 0;
+  font-style: italic;
+}

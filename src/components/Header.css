@@ -1,0 +1,114 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(247, 246, 241, 0.85);
+  backdrop-filter: saturate(130%) blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 3px;
+  width: 22px;
+  height: 22px;
+  padding: 2px;
+  background: var(--accent-soft);
+  border-radius: 5px;
+}
+
+.brand-mark-bar {
+  display: block;
+  width: 4px;
+  background: var(--accent-ink);
+  border-radius: 2px;
+}
+
+.brand-mark-bar:nth-child(1) { height: 40%; }
+.brand-mark-bar:nth-child(2) { height: 70%; }
+.brand-mark-bar:nth-child(3) { height: 95%; }
+
+.brand-name {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+}
+
+.header-nav {
+  display: flex;
+  gap: 22px;
+  font-size: 14px;
+}
+
+.header-nav a {
+  color: var(--text-soft);
+  text-decoration: none;
+  padding: 4px 2px;
+  border-bottom: 1px solid transparent;
+  transition: color 120ms ease, border-color 120ms ease;
+}
+
+.header-nav a:hover {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+
+.header-account {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.header-email {
+  color: var(--text-muted);
+  max-width: 180px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-signout {
+  padding: 6px 12px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text-soft);
+  border-radius: 999px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color 120ms ease, color 120ms ease;
+}
+
+.header-signout:hover {
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+@media (max-width: 720px) {
+  .header-nav {
+    display: none;
+  }
+  .header-email {
+    display: none;
+  }
+}

@@ -1,0 +1,27 @@
+.page-fallback {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  gap: 14px;
+  background: var(--bg);
+}
+
+.page-fallback-spinner {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: 3px solid var(--accent-soft);
+  border-top-color: var(--accent-ink);
+  animation: spin 700ms linear infinite;
+}
+
+.page-fallback-text {
+  font-size: 13px;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
